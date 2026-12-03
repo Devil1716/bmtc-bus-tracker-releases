@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "24.0",
-  "apkUrl": "https://raw.githubusercontent.com/Devil1716/bmtc-bus-tracker-releases/main/apk/bmtc-401am-v24.0.apk",
-  "sha256": "8ceaeb72ebeb4d5d24fa2a7c2a5be1580bfe9a69c872630fdff7ec0c6ef35e8b",
-  "notes": "v24: BMTC Live for every route. New design, Apple-like vector maps with light and dark styles and 3D buildings, a 2D/3D toggle, gliding live buses, everyday alarms, trip planner, nearby stops, and a stop widget. Open BMTC → More → Check for updates."
+  "versionCode": 25,
+  "versionName": "25.0",
+  "apkUrl": "https://raw.githubusercontent.com/Devil1716/bmtc-bus-tracker-releases/main/apk/bmtc-401am-v25.0.apk",
+  "sha256": "081fdff662565a0818e2c5fb8fcfcaa5cc483f78dc42045586fe3f2e35836219",
+  "notes": "v25: crash fix for reminder watcher, alarms no longer fire in a loop in demo mode, back stack kept on rotation, live screens stop polling in the background, journey times stay in order, 3D bus marker and smoother follow camera, height-shaded buildings, and CI on every pull request. Open Settings → Check for updates."
 }
